@@ -1,1 +1,1 @@
-Welcome to the wpdotnet-sdk wiki!
+Welcome to WordPress on .NET Core!
