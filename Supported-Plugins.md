@@ -3,6 +3,7 @@ The following is a list of plugins used by our beta testers. The check mark indi
 > Note: caching plugins are not necessary, as wpdotnet has the ASP.NET Core response cache already built in. We also don't foresee the need for security plugins for now (Wordfence etc.).
 
 - [x] Advanced Custom Fields
+- [x] Advanced noCaptcha & invisible captcha
 - [ ] Akismet
 - [ ] Alexa Certify
 - [ ] All in one security
@@ -39,7 +40,7 @@ The following is a list of plugins used by our beta testers. The check mark indi
 - [x] Google Analytics for Dashboard WP
 - [ ] Google Captcha
 - [x] Google comments widget
-- [x] Gravity Forms
+- [x] Gravity Forms (no longer free)
 - [ ] Gsuite
 - [x] HTML Editor Syntax Highlighter
 - [x] Insert Headers and Footers
